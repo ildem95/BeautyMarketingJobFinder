@@ -2394,8 +2394,8 @@
     "contract_type": null,
     "posted_date": null,
     "id": "e66630a341ecef93",
-    "relevance_score": 80,
-    "relevance_reason": "Ruolo di Brand Manager in linea con il profilo, ma la sede non è specificata, quindi non è chiaro se soddisfa la preferenza per Milano o lavoro remoto/ibrido",
+    "relevance_score": 65,
+    "relevance_reason": "Ruolo di Brand Manager nel settore beauty perfettamente in linea, ma la sede non è specificata e potrebbe non corrispondere a Milano o a modalità ibrida/remota.",
     "first_seen": "2026-09-09T12:37:08.238124+00:00",
     "status": "nuovo"
   },
@@ -3130,7 +3130,7 @@
     "posted_date": "2026-11-06T07:43:53Z",
     "id": "8b0e4bc08c58e03f",
     "relevance_score": 80,
-    "relevance_reason": "Ruolo marketing rilevante, sede a Milano, esperienza compatibile con il profilo junior",
+    "relevance_reason": "Ruolo di Product Manager in ambito marketing/brand a Milano, in linea con le competenze, ma il settore FMCG non è specificamente beauty",
     "first_seen": "2026-11-13T15:13:19.689976+00:00",
     "status": "nuovo"
   },
@@ -3234,8 +3234,8 @@
     "contract_type": null,
     "posted_date": null,
     "id": "5d8dc5e1779ad263",
-    "relevance_score": 88,
-    "relevance_reason": "Posizione junior in product marketing nel settore beauty, a Milano, perfettamente in linea con il profilo della candidata",
+    "relevance_score": 87,
+    "relevance_reason": "Posizione in linea con esperienza di brand manager, nel settore beauty a Milano e ruolo di marketing prodotto",
     "first_seen": "2026-11-23T19:03:26.641885+00:00",
     "status": "nuovo"
   },
@@ -3340,7 +3340,7 @@
     "posted_date": null,
     "id": "8c38160c9918d2eb",
     "relevance_score": 92,
-    "relevance_reason": "Ruolo in linea con brand/marketing nel settore beauty a Milano, richiede 2-3 anni d'esperienza, quindi molto pertinente",
+    "relevance_reason": "Il ruolo di Category Specialist è focalizzato su brand, marketing e gestione di categoria, richiede 2-3 anni di esperienza (corrispondente al profilo) ed è basato a Milano, quindi è molto allineato con le aspettative della candidata.",
     "first_seen": "2026-11-30T20:00:22.018006+00:00",
     "status": "nuovo"
   },
