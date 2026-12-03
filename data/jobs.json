@@ -2665,7 +2665,7 @@
     "posted_date": null,
     "id": "914d93918f8863ad",
     "relevance_score": 80,
-    "relevance_reason": "Ruolo pertinente al marketing/brand, con esperienza compatibile e sede non specificata, quindi potenzialmente adatta a Milano",
+    "relevance_reason": "Ruolo di brand marketing adatto, ma sede non specificata",
     "first_seen": "2026-10-15T12:53:04.912617+00:00",
     "status": "nuovo"
   },
@@ -3159,8 +3159,8 @@
     "contract_type": "full_time",
     "posted_date": "2026-11-11T18:12:15Z",
     "id": "5bdce2ff0b0f34bd",
-    "relevance_score": 60,
-    "relevance_reason": "Ruolo di Brand Manager a Milano, ma fuori dal settore beauty desiderato",
+    "relevance_score": 55,
+    "relevance_reason": "Ruolo pertinente ma settore healthcare non in linea con l'interesse per il beauty",
     "first_seen": "2026-11-16T16:49:28.092941+00:00",
     "status": "nuovo"
   },
@@ -3234,8 +3234,8 @@
     "contract_type": null,
     "posted_date": null,
     "id": "5d8dc5e1779ad263",
-    "relevance_score": 87,
-    "relevance_reason": "Posizione in linea con esperienza di brand manager, nel settore beauty a Milano e ruolo di marketing prodotto",
+    "relevance_score": 80,
+    "relevance_reason": "Ruolo marketing beauty a Milano, compatibile con esperienza e senza requisiti senior",
     "first_seen": "2026-11-23T19:03:26.641885+00:00",
     "status": "nuovo"
   },
@@ -3357,6 +3357,36 @@
     "relevance_score": 90,
     "relevance_reason": "Ruolo di Product Manager nel settore beauty, sede Milano, in linea con le competenze di brand/marketing della candidata e non è uno stage",
     "first_seen": "2026-11-30T20:00:22.018006+00:00",
+    "status": "nuovo"
+  },
+  {
+    "company": "Amazon EU SARL ",
+    "title": "Associate Account Manager, Amazon Vendor Services",
+    "location": "Milano, Provincia di Milano",
+    "url": "https://www.adzuna.it/details/5986638035?utm_medium=api&utm_source=bf14fd48",
+    "source": "adzuna",
+    "description": "At Amazon we’re on the lookout for the curious, those who think big and accept challenges, willing to come build the future with us. AVS is a paid B2B service that aims at helping strategic brands partner with Amazon to grow their business. As an Associate Account Manager (internally referred to as Brand Specialist), you will gain 360-degree exposure to all areas of e-commerce from local to Pan-EU level, owning the relationship with your brand and structuring with them both a short- and long-te…",
+    "contract_type": "full_time",
+    "posted_date": "2026-12-02T20:22:05Z",
+    "id": "4c58d0a2461c87c9",
+    "relevance_score": 90,
+    "relevance_reason": "Ruolo di Brand Specialist in Milano, coerente con l'esperienza di brand manager junior e non è uno stage",
+    "first_seen": "2026-12-03T08:35:13.620117+00:00",
+    "status": "nuovo"
+  },
+  {
+    "company": "Shiseido",
+    "title": "Manager, CRM & Digital Marketing",
+    "location": "Remote",
+    "url": "https://careers.shiseido.com/job/Remote-Manager%2C-CRM-&-Digital-Marketing-NY/1453583433/",
+    "source": "custom_llm",
+    "description": "",
+    "contract_type": null,
+    "posted_date": "Dec 1, 2026",
+    "id": "621f0201a11cc774",
+    "relevance_score": 80,
+    "relevance_reason": "ruolo di digital marketing pertinente e sede remote adatta",
+    "first_seen": "2026-12-03T08:35:13.620117+00:00",
     "status": "nuovo"
   }
 ]
