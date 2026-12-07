@@ -2664,8 +2664,8 @@
     "contract_type": null,
     "posted_date": null,
     "id": "914d93918f8863ad",
-    "relevance_score": 70,
-    "relevance_reason": "Il ruolo di Brand Activation Manager è affine al profilo di brand/marketing richiesto, ma la sede non è indicata, quindi non è chiaro se soddisfi la preferenza per Milano/ibrido.",
+    "relevance_score": 75,
+    "relevance_reason": "Ruolo di Brand Activation Manager in linea con il profilo, ma la sede non è specificata",
     "first_seen": "2026-10-15T12:53:04.912617+00:00",
     "status": "nuovo"
   },
@@ -3174,8 +3174,8 @@
     "contract_type": "full_time",
     "posted_date": "2026-10-25T17:52:29Z",
     "id": "40892d75b21b2d75",
-    "relevance_score": 88,
-    "relevance_reason": "Ruolo Brand Manager in skincare a Milano, in linea con l'esperienza e l'obiettivo di entrare nel settore beauty",
+    "relevance_score": 95,
+    "relevance_reason": "Ruolo altamente pertinente, brand manager nel settore skincare a Milano, in linea con le aspettative della candidata",
     "first_seen": "2026-11-16T16:49:28.092941+00:00",
     "status": "nuovo"
   },
@@ -3204,8 +3204,8 @@
     "contract_type": "full_time",
     "posted_date": "2026-11-18T18:16:29Z",
     "id": "dc0c1ca77f593972",
-    "relevance_score": 65,
-    "relevance_reason": "Ruolo di Brand Manager in linea con l'esperienza, ma il settore (continence care) non è beauty; posizione a Legnano (Milano) è accettabile e non è uno stage.",
+    "relevance_score": 60,
+    "relevance_reason": "Ruolo pertinente ma settore non beauty, sede adeguata",
     "first_seen": "2026-11-20T16:01:22.890373+00:00",
     "status": "nuovo"
   },
@@ -3264,8 +3264,8 @@
     "contract_type": null,
     "posted_date": "2026-11-20T17:42:37Z",
     "id": "54b4993e22784c64",
-    "relevance_score": 65,
-    "relevance_reason": "Ruolo Junior Brand Manager adatto all'esperienza, sede Milano, ma settore giocattoli non è quello beauty desiderato",
+    "relevance_score": 60,
+    "relevance_reason": "Ruolo di Brand Manager in linea, ma settore giocattoli non corrisponde al target beauty",
     "first_seen": "2026-11-25T17:52:55.987792+00:00",
     "status": "nuovo"
   },
@@ -3387,6 +3387,21 @@
     "relevance_score": 80,
     "relevance_reason": "ruolo di digital marketing pertinente e sede remote adatta",
     "first_seen": "2026-12-03T08:35:13.620117+00:00",
+    "status": "nuovo"
+  },
+  {
+    "company": "Pinalli",
+    "title": "Beauty Trade Marketing & Field Activation Specialist",
+    "location": "Milano MI",
+    "url": "https://it.jooble.org/jdp/-6808862785893866492?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+    "source": "google_jobs:Jooble",
+    "description": "Pinalli S.r.l. cerca una figura che coordini le attività di brand management, pianificazione e presidio beauty e hostess. La persona gestirà i rapporti con i brand partner, analizzerà i risultati di sell-out e condividerà dati e feedback per ottimizzare le attività sul territorio. \n\n Il ruolo prevede la pianificazione dei calendari con la rete vendita, il supporto ai punti vendita e il coordinamento di agenzie e risorse. \n\n#J-18808-Ljbffr",
+    "contract_type": null,
+    "posted_date": null,
+    "id": "9fff6990fd231d16",
+    "relevance_score": 88,
+    "relevance_reason": "Ruolo di Trade Marketing nel settore beauty a Milano, in linea con l'esperienza di 3 anni e le ambizioni di brand/marketing della candidata.",
+    "first_seen": "2026-12-07T20:39:46.487962+00:00",
     "status": "nuovo"
   }
 ]
