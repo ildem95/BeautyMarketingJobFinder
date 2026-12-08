@@ -2664,8 +2664,8 @@
     "contract_type": null,
     "posted_date": null,
     "id": "914d93918f8863ad",
-    "relevance_score": 75,
-    "relevance_reason": "Ruolo di Brand Activation Manager in linea con il profilo, ma la sede non è specificata",
+    "relevance_score": 70,
+    "relevance_reason": "Ruolo in linea con il brand marketing, ma mancano informazioni su sede e contratto",
     "first_seen": "2026-10-15T12:53:04.912617+00:00",
     "status": "nuovo"
   },
@@ -3159,8 +3159,8 @@
     "contract_type": "full_time",
     "posted_date": "2026-11-11T18:12:15Z",
     "id": "5bdce2ff0b0f34bd",
-    "relevance_score": 55,
-    "relevance_reason": "Ruolo pertinente ma settore healthcare non in linea con l'interesse per il beauty",
+    "relevance_score": 60,
+    "relevance_reason": "Ruolo di Brand Manager in linea ma settore farmaceutico non corrisponde alle ambizioni beauty",
     "first_seen": "2026-11-16T16:49:28.092941+00:00",
     "status": "nuovo"
   },
@@ -3264,8 +3264,8 @@
     "contract_type": null,
     "posted_date": "2026-11-20T17:42:37Z",
     "id": "54b4993e22784c64",
-    "relevance_score": 60,
-    "relevance_reason": "Ruolo di Brand Manager in linea, ma settore giocattoli non corrisponde al target beauty",
+    "relevance_score": 80,
+    "relevance_reason": "Ruolo Junior Brand Manager a Milano, in ambito marketing, ma nel settore giocattoli anziché beauty",
     "first_seen": "2026-11-25T17:52:55.987792+00:00",
     "status": "nuovo"
   },
