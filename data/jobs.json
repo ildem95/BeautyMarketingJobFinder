@@ -2889,8 +2889,8 @@
     "contract_type": null,
     "posted_date": null,
     "id": "9beceab7c35bc761",
-    "relevance_score": 55,
-    "relevance_reason": "Il ruolo di Trade Marketing Coordinator è pertinente al settore marketing/brand, ma la sede non è indicata e potrebbe non corrispondere a Milano, riducendo la pertinenza.",
+    "relevance_score": 70,
+    "relevance_reason": "Ruolo di Trade Marketing in linea con il profilo, ma la sede non è specificata",
     "first_seen": "2026-11-02T17:01:06.454533+00:00",
     "status": "nuovo"
   },
@@ -3054,8 +3054,8 @@
     "contract_type": null,
     "posted_date": null,
     "id": "dcf6ee2b5741c76a",
-    "relevance_score": 60,
-    "relevance_reason": "Ruolo di Trade Marketing pertinente al brand, ma la sede non è specificata e potrebbe non corrispondere a Milano",
+    "relevance_score": 70,
+    "relevance_reason": "Ruolo di Trade Marketing nel settore beauty in linea con il profilo, ma la sede non è specificata e potrebbe non soddisfare la preferenza per Milano o modalità ibrida/remota.",
     "first_seen": "2026-11-09T17:10:44.585986+00:00",
     "status": "nuovo"
   },
@@ -3264,8 +3264,8 @@
     "contract_type": null,
     "posted_date": "2026-11-20T17:42:37Z",
     "id": "54b4993e22784c64",
-    "relevance_score": 60,
-    "relevance_reason": "Ruolo in linea ma settore giocattoli non corrisponde al target beauty",
+    "relevance_score": 70,
+    "relevance_reason": "Ruolo in linea con le competenze di brand manager e sede a Milano, ma il settore dei giocattoli non corrisponde al target beauty della candidata.",
     "first_seen": "2026-11-25T17:52:55.987792+00:00",
     "status": "nuovo"
   },
@@ -3294,8 +3294,8 @@
     "contract_type": null,
     "posted_date": "2026-11-24T08:07:10Z",
     "id": "ff517a68b8b75c1e",
-    "relevance_score": 52,
-    "relevance_reason": "Posizione di Brand Manager in ambito farmaceutico, non nel settore beauty richiesto",
+    "relevance_score": 60,
+    "relevance_reason": "Ruolo di Brand Manager in ambito farmaceutico a Milano: sede e funzione coerenti, ma settore non allineato al target beauty della candidata",
     "first_seen": "2026-11-27T17:12:54.527026+00:00",
     "status": "nuovo"
   },
@@ -3462,6 +3462,21 @@
     "relevance_score": 70,
     "relevance_reason": "Ruolo di Trade Marketing Specialist in Milano, adatto al livello di esperienza, ma non è nel settore beauty richiesto dalla candidata",
     "first_seen": "2026-12-09T22:06:01.859714+00:00",
+    "status": "nuovo"
+  },
+  {
+    "company": "Veralab",
+    "title": "Product Manager - Beauty Launch & Strategy",
+    "location": "Milano MI",
+    "url": "https://it.jooble.org/jdp/2654742950075700743?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+    "source": "google_jobs:Jooble",
+    "description": "Veralab cerca un Product Manager per il team Product Marketing & Development. La risorsa definirà e implementerà la strategia di sviluppo e lancio dei prodotti, guidando l'intero ciclo di gestione prodotto in collaborazione con stakeholder chiave. \n\n Si richiede capacità di analisi di mercato, defining USP, coordinating brief, sourcing, go-to-market e gestione budgeting, con focus sul settore beauty e sull'allineamento tra contenuti, attivazione e digitale. \n\n#J-18808-Ljbffr",
+    "contract_type": null,
+    "posted_date": null,
+    "id": "678d75c48e4bd7ee",
+    "relevance_score": 90,
+    "relevance_reason": "Ruolo coerente con esperienza e settore desiderato",
+    "first_seen": "2026-12-10T23:51:27.793263+00:00",
     "status": "nuovo"
   }
 ]
