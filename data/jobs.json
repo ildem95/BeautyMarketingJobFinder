@@ -1314,8 +1314,8 @@
     "contract_type": "full_time",
     "posted_date": "2026-07-16T06:29:15Z",
     "id": "7a9ea5378c549ec2",
-    "relevance_score": 60,
-    "relevance_reason": "Ruolo parzialmente legato al brand ma più orientato all'account management, quindi solo moderatamente pertinente",
+    "relevance_score": 90,
+    "relevance_reason": "Ruolo di Brand Specialist in ambito marketing a Milano, pieno tempo e non senior, perfettamente in linea con il profilo della candidata",
     "first_seen": "2026-07-21T09:57:32.554591+00:00",
     "status": "nuovo"
   },
@@ -3159,8 +3159,8 @@
     "contract_type": "full_time",
     "posted_date": "2026-11-11T18:12:15Z",
     "id": "5bdce2ff0b0f34bd",
-    "relevance_score": 60,
-    "relevance_reason": "Ruolo di Brand Manager in linea ma settore farmaceutico non corrisponde alle ambizioni beauty",
+    "relevance_score": 55,
+    "relevance_reason": "Ruolo di Brand Manager in linea, ma settore farmaceutico/healthcare non corrisponde al target beauty della candidata; sede Milano ok, non è stage.",
     "first_seen": "2026-11-16T16:49:28.092941+00:00",
     "status": "nuovo"
   },
@@ -3174,8 +3174,8 @@
     "contract_type": "full_time",
     "posted_date": "2026-10-25T17:52:29Z",
     "id": "40892d75b21b2d75",
-    "relevance_score": 95,
-    "relevance_reason": "Ruolo altamente pertinente, brand manager nel settore skincare a Milano, in linea con le aspettative della candidata",
+    "relevance_score": 88,
+    "relevance_reason": "Ruolo di Brand Manager nel settore skincare con sede a Milano, perfettamente in linea con l'esperienza di 3 anni e l'interesse per il beauty",
     "first_seen": "2026-11-16T16:49:28.092941+00:00",
     "status": "nuovo"
   },
@@ -3369,8 +3369,8 @@
     "contract_type": "full_time",
     "posted_date": "2026-12-02T20:22:05Z",
     "id": "4c58d0a2461c87c9",
-    "relevance_score": 90,
-    "relevance_reason": "Ruolo di Brand Specialist in Milano, coerente con l'esperienza di brand manager junior e non è uno stage",
+    "relevance_score": 55,
+    "relevance_reason": "Ruolo più orientato all'account management e vendite B2B che al marketing brand, ma comunque con contatto diretto ai brand; sede a Milano, non è uno stage.",
     "first_seen": "2026-12-03T08:35:13.620117+00:00",
     "status": "nuovo"
   },
@@ -3477,6 +3477,36 @@
     "relevance_score": 90,
     "relevance_reason": "Ruolo coerente con esperienza e settore desiderato",
     "first_seen": "2026-12-10T23:51:27.793263+00:00",
+    "status": "nuovo"
+  },
+  {
+    "company": "Maw Filiale di Milano Corso Lodi",
+    "title": "Beauty & Haircare Digital Brand Growth Specialist",
+    "location": "Lainate MI",
+    "url": "https://www.jobleads.com/it/job/beauty-haircare-digital-brand-growth-specialist--lainate--e91dc0b45bf3c6a1de968301ec46ccf18?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+    "source": "google_jobs:JobLeads",
+    "description": "Maw Filiale di Milano Corso Lodi ricerca un Digital Marketing Specialist per una realtà del settore cosmetico professionale, specializzata in prodotti haircare e beauty care destinati ai mercati nazionale e internazionale. La persona gestirà i canali social, le campagne pubblicitarie online e la produzione di contenuti, contribuendo alla visibilità e alle attività commerciali del brand.\n\nÈ richiesta esperienza nel marketing, conoscenza di Adobe Creative Cloud e ottimo inglese.",
+    "contract_type": null,
+    "posted_date": null,
+    "id": "1c37b7d7cd6aaaa4",
+    "relevance_score": 88,
+    "relevance_reason": "L'annuncio è in linea con l'esperienza di brand management nel settore beauty e la sede è nella zona di Milano",
+    "first_seen": "2026-12-12T00:09:24.659154+00:00",
+    "status": "nuovo"
+  },
+  {
+    "company": "Sephora USA, Inc.",
+    "title": "Beauty Category Strategy & Growth Manager — Flexible Work",
+    "location": "Milano MI",
+    "url": "https://it.jobrapido.com/jobpreview/6503667371641667584?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+    "source": "google_jobs:Jobrapido",
+    "description": "Sephora is seeking a category professional to join its Offer Department, Category Team in Milan. The role covers analysis of assigned beauty categories, weekly sell-out performance and recommendations to improve sales and market share, alongside brand marketing plans, assortment choices and supplier partnerships. You will monitor budgets, coordinate annual action plans across commercial, merchandising, finance and supply teams, and support product launches and forecasts. #J-18808-Ljbffr",
+    "contract_type": null,
+    "posted_date": null,
+    "id": "404a7b6ae8c168dd",
+    "relevance_score": 90,
+    "relevance_reason": "Ruolo di Category Strategy & Growth Manager a Milano in ambito beauty, pertinente al profilo di brand manager con 3 anni d'esperienza e senza essere uno stage",
+    "first_seen": "2026-12-12T00:09:24.659154+00:00",
     "status": "nuovo"
   }
 ]
