@@ -2664,8 +2664,8 @@
     "contract_type": null,
     "posted_date": null,
     "id": "914d93918f8863ad",
-    "relevance_score": 70,
-    "relevance_reason": "Ruolo in linea con il brand marketing, ma mancano informazioni su sede e contratto",
+    "relevance_score": 65,
+    "relevance_reason": "Ruolo in linea con le competenze di brand/marketing, ma la sede non è specificata, rendendo incerta la corrispondenza con la preferenza per Milano",
     "first_seen": "2026-10-15T12:53:04.912617+00:00",
     "status": "nuovo"
   },
@@ -3429,8 +3429,8 @@
     "contract_type": null,
     "posted_date": "2026-12-05T08:11:34Z",
     "id": "7f11dc0a74d9e95d",
-    "relevance_score": 70,
-    "relevance_reason": "Ruolo di Assistant Brand Manager in linea con l'esperienza, ma il settore snack non corrisponde alla preferenza per il beauty",
+    "relevance_score": 85,
+    "relevance_reason": "Ruolo di Assistant Brand Manager a Milano corrisponde al profilo marketing/brand della candidata, anche se il settore (snacking) non è quello beauty desiderato",
     "first_seen": "2026-12-09T22:06:01.859714+00:00",
     "status": "nuovo"
   },
@@ -3507,6 +3507,51 @@
     "relevance_score": 90,
     "relevance_reason": "Ruolo di Category Strategy & Growth Manager a Milano in ambito beauty, pertinente al profilo di brand manager con 3 anni d'esperienza e senza essere uno stage",
     "first_seen": "2026-12-12T00:09:24.659154+00:00",
+    "status": "nuovo"
+  },
+  {
+    "company": "Michael Page",
+    "title": "Vision Care Brand Manager: Launch & Growth in Italy",
+    "location": "Milano MI",
+    "url": "https://www.jobleads.com/it/job/vision-care-brand-manager-launch-growth-in-italy--milano--e83dfa524583a06b9a83f3899c80169ec?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+    "source": "google_jobs:JobLeads",
+    "description": "Michael Page International Italia S.r.l. cerca un Junior Brand Manager per Vision Care a Milano. La posizione offre l'opportunità di contribuire alla crescita di marchi leader tramite analisi di mercato, attività promozionali, lanci di nuovi prodotti e campagne integrate B2C.\n\nIl candidato ideale ha almeno 3 anni in brand management o marketing, una laurea in Marketing/Economia/Business, solide capacità analitiche, Excel e PowerPoint, ed è fluente in italiano e inglese.",
+    "contract_type": null,
+    "posted_date": null,
+    "id": "7456887d4c6dcf57",
+    "relevance_score": 70,
+    "relevance_reason": "Buona corrispondenza su ruolo e sede, ma il settore Vision Care non è in linea con l'interesse per il beauty",
+    "first_seen": "2026-12-15T03:08:10.225126+00:00",
+    "status": "nuovo"
+  },
+  {
+    "company": "La Prairie Group",
+    "title": "Junior Luxury Beauty Marketing & Product Launch Specialist",
+    "location": "Milano MI",
+    "url": "https://www.jobleads.com/it/job/junior-luxury-beauty-marketing-product-launch-specialist--milano--e741b39a05ec8bc43749ff134649443c6?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
+    "source": "google_jobs:JobLeads",
+    "description": "La Prairie cerca un/una Junior Product Manager appassionato/a e organizzato/a per il team Marketing di Milano. La posizione offre esperienza concreta in marketing, CRM, digitale, eventi e gestione di progetti nel settore luxury skincare, contribuendo alla realizzazione di attività marketing e all'analisi dei dati di vendita.\n\nLa persona supporterà report, presentazioni, lanci prodotto e meeting commerciali, coordinerà materiali marketing e gestirà asset digitali per partner e-retail.",
+    "contract_type": null,
+    "posted_date": null,
+    "id": "f91baa9f0ead3bdc",
+    "relevance_score": 88,
+    "relevance_reason": "Annuncio in linea con esperienza di 3+ anni, ruolo junior nel marketing/brand del beauty a Milano, nessun stage o requisito senior",
+    "first_seen": "2026-12-15T03:08:10.225126+00:00",
+    "status": "nuovo"
+  },
+  {
+    "company": "Coty",
+    "title": "Rimmel Brand Manager - 1 Year Contract",
+    "location": "",
+    "url": "https://careers.coty.com/job/London-Rimmel-Brand-Manager-1-Year-Contract-LND-SW19-4DR/1465423533/",
+    "source": "custom_llm",
+    "description": "",
+    "contract_type": null,
+    "posted_date": null,
+    "id": "54ef491a6868c664",
+    "relevance_score": 55,
+    "relevance_reason": "Ruolo pertinente ma mancano informazioni su sede e contratto",
+    "first_seen": "2026-12-15T03:08:10.225126+00:00",
     "status": "nuovo"
   }
 ]
