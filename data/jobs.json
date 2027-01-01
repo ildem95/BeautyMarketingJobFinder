@@ -3055,7 +3055,7 @@
     "posted_date": null,
     "id": "dcf6ee2b5741c76a",
     "relevance_score": 70,
-    "relevance_reason": "Ruolo di Trade Marketing coerente con il profilo, ma la sede non è specificata e potrebbe non soddisfare la preferenza per Milano",
+    "relevance_reason": "Ruolo pertinente al marketing/brand, ma la sede non è specificata e non è chiaro se sia a Milano o in modalità ibrida/remota",
     "first_seen": "2026-11-09T17:10:44.585986+00:00",
     "status": "nuovo"
   },
@@ -3159,8 +3159,8 @@
     "contract_type": "full_time",
     "posted_date": "2026-11-11T18:12:15Z",
     "id": "5bdce2ff0b0f34bd",
-    "relevance_score": 65,
-    "relevance_reason": "Ruolo di Brand Manager in linea con le competenze, ma il settore farmaceutico non è quello beauty desiderato dalla candidata",
+    "relevance_score": 60,
+    "relevance_reason": "ruolo pertinente ma settore farmaceutico non in linea con ambito beauty",
     "first_seen": "2026-11-16T16:49:28.092941+00:00",
     "status": "nuovo"
   },
@@ -3234,8 +3234,8 @@
     "contract_type": null,
     "posted_date": null,
     "id": "5d8dc5e1779ad263",
-    "relevance_score": 85,
-    "relevance_reason": "Ruolo di Product Marketing Assistant nel beauty a Milano, coerente con l’esperienza e gli obiettivi di marca",
+    "relevance_score": 88,
+    "relevance_reason": "Ruolo di Product Marketing Assistant in ambito beauty a Milano, in linea con l'esperienza di brand/marketing della candidata e senza indicazioni di stage",
     "first_seen": "2026-11-23T19:03:26.641885+00:00",
     "status": "nuovo"
   },
@@ -3265,7 +3265,7 @@
     "posted_date": "2026-11-20T17:42:37Z",
     "id": "54b4993e22784c64",
     "relevance_score": 55,
-    "relevance_reason": "Ruolo Junior Brand Manager a Milano è coerente, ma il settore giocattoli non corrisponde alla desiderata cosmetica/beauty",
+    "relevance_reason": "Ruolo di Junior Brand Manager a Milano, ma non nel settore beauty desiderato dalla candidata",
     "first_seen": "2026-11-25T17:52:55.987792+00:00",
     "status": "nuovo"
   },
@@ -3549,8 +3549,8 @@
     "contract_type": null,
     "posted_date": null,
     "id": "54ef491a6868c664",
-    "relevance_score": 80,
-    "relevance_reason": "Ruolo di Brand Manager nel settore beauty perfettamente in linea, senza indicazioni di stage o location incompatibile",
+    "relevance_score": 55,
+    "relevance_reason": "Ruolo di Brand Manager in linea, ma mancano sede e dettagli contrattuali",
     "first_seen": "2026-12-15T03:08:10.225126+00:00",
     "status": "nuovo"
   },
@@ -3609,8 +3609,8 @@
     "contract_type": "full_time",
     "posted_date": "2026-12-20T18:40:16Z",
     "id": "3dfa9b0143355842",
-    "relevance_score": 88,
-    "relevance_reason": "Offerta in linea con esperienza di Brand Manager junior, sede a Milano",
+    "relevance_score": 55,
+    "relevance_reason": "Ruolo di Junior Brand Manager nel settore beverage, non in linea con l'interesse per il beauty",
     "first_seen": "2026-12-21T16:37:49.862135+00:00",
     "status": "nuovo"
   },
